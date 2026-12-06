@@ -2,7 +2,7 @@ const urlParams = new URLSearchParams(window.location.search);
 const bookId = urlParams.get(QueryParams.BOOK);
 const chapterId = +urlParams.get(QueryParams.CHAPTER);
 const pageId = +urlParams.get(QueryParams.PAGE);
-const WORD_PER_PAGE = 250;
+const wordsPerPage = +urlParams.get(QueryParams.WORDS_PER_PAGE) || 250;
 
 const activeBook = BookList[bookId];
 const activateChapter = activeBook.chapters[chapterId - 1];
@@ -65,6 +65,7 @@ function buildReadLink ({ book, chapter, page }) {
 
 function buildPages (content) {
 	const paragraphs = content
+		.replace(/\r\n/g, '\n') // for local server only
 		.trim()
 		.split(`\n\n`)
 		.filter((p) => {
@@ -80,7 +81,7 @@ function buildPages (content) {
 		currentPage.push(p);
 		const wordCount = currentPage.join('\n\n')
 		.split(/\s+/).length;
-		if (wordCount <= WORD_PER_PAGE) {
+		if (wordCount <= wordsPerPage) {
 			return;
 		}
 

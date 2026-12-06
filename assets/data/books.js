@@ -46,6 +46,7 @@ const QueryParams = Object.freeze({
 	BOOK: 'book',
 	PAGE: 'page',
 	SERIES: 'series',
+	WORDS_PER_PAGE: 'wpp',
 });
 
 class Series {

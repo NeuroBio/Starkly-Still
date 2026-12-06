@@ -9,3 +9,6 @@ Tag Italics:
 Be wary of where your cursor is when you change the format; you can use it for the search OR replace.
 
 Bold is same but with <b>^&</b>
+
+#### Serve
+- `npx http-server`
