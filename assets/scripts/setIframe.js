@@ -1,6 +1,6 @@
 const fragments = window.location.pathname.split('.')[0].split('/');
 const bookId = fragments[fragments.length -1];
-const wordsPerPage = DEFAULT_WORDS_PER_PAGE;
+const wordsPerPage = getWordsPerPageValue();
 const currentParams = window.location.search
 	|| `?${
 		QueryParams.CHAPTER}=1&${

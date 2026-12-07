@@ -13,7 +13,7 @@ Object.values(BookList).forEach((book) => {
 	const bookTitle = book.title;
 	const chapterTitle = book.chapters[bookmark.chapterId - 1].title || bookmark.chapterId;
 	const pageId = +bookmark.pageId;
-	const wpp = settings?.wpp || DEFAULT_WORDS_PER_PAGE
+	const wordsPerPage = getWordsPerPageValue();
 	const entry = bookmarks.append('li')
 		.attr(`class`, 'link-entry')
 	entry.append('a')
@@ -21,7 +21,7 @@ Object.values(BookList).forEach((book) => {
 		.attr('href', `./${book.id}.html?${
 			QueryParams.CHAPTER}=${bookmark.chapterId}&${
 			QueryParams.PAGE}=${pageId}&${
-			QueryParams.WORDS_PER_PAGE}=${wpp}`)
+			QueryParams.WORDS_PER_PAGE}=${wordsPerPage}`)
 		.text(`${bookTitle} at chapter: ${chapterTitle}, page ${pageId}`);
 	addedBookmark = true;
 });
@@ -31,7 +31,6 @@ if (!addedBookmark) {
 }
 
 if (settings) {
-	console.log(settings)
 	settingsElement.append('li')
 		.text(`Words Per Page: ${settings.wpp}`)
 		.attr(`class`, 'empty-entry');

@@ -3,7 +3,6 @@ const urlParams = new URLSearchParams(window.location.search);
 const bookList = d3.select('#books');
 const currentBookId = urlParams.get(QueryParams.BOOK) || SeriesList[SeriesTitle.ALPINE].books[0].id;
 const currentBook = BookList[currentBookId];
-const settings = JSON.parse(localStorage.getItem('settings'), '');
 
 let init = false;
 
@@ -122,7 +121,7 @@ function setChapters (activeBook) {
 		const page = bookmark === chapter.id
 			? pageId || 1
 			: 1;
-		const wpp = settings?.wpp || DEFAULT_WORDS_PER_PAGE;
+		const wordsPerPage = getWordsPerPageValue();
 		const entry = activeSection.append('li')
 			.attr('class', 'link-entry');
 		const link = entry.append('a')
@@ -131,7 +130,7 @@ function setChapters (activeBook) {
 			.attr('href', `./${activeBook.id}.html?${
 				QueryParams.CHAPTER}=${chapter.id}&${
 				QueryParams.PAGE}=${page}&${
-				QueryParams.WORDS_PER_PAGE}=${wpp}`)
+				QueryParams.WORDS_PER_PAGE}=${wordsPerPage}`)
 			.attr('tabindex', i === 0 ? 0 : -1)
 			.on('keydown', () => jumpToNextChapter(event, i, totalChapters));
 		

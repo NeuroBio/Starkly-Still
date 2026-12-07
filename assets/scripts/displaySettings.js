@@ -1,5 +1,4 @@
-const settings = JSON.parse(localStorage.getItem('settings'), '');
-const wordsPerPage = settings?.wpp || DEFAULT_WORDS_PER_PAGE.toString();
+const wordsPerPage = getWordsPerPageValue();
 
 const wordsPerPageGroup = d3.selectAll('input[type="radio"][name="words-per-page"]');
 wordsPerPageGroup.property('checked', (_, i, nodes) => nodes[i].value === wordsPerPage);
