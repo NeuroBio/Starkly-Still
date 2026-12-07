@@ -3,6 +3,7 @@ const bookId = urlParams.get(QueryParams.BOOK);
 const chapterId = +urlParams.get(QueryParams.CHAPTER);
 const pageId = +urlParams.get(QueryParams.PAGE);
 const wordsPerPage = urlParams.get(QueryParams.WORDS_PER_PAGE) || getWordsPerPageValue();
+const showAll = wordsPerPage === WordsPerPageOptions.ALL;
 
 const activeBook = BookList[bookId];
 const activateChapter = activeBook.chapters[chapterId - 1];
@@ -34,6 +35,11 @@ function buildHeader() {
 	}
 }
 function buildChapterLinks () {
+	if (showAll) {
+		d3.select('#button-box-page').remove();
+		return;
+	}
+
 	const priorChapter = d3.select('#prior-chapter');
 	if (chapterId === 1) {
 		priorChapter.classed('hide', true);
@@ -80,9 +86,14 @@ function buildPages (content) {
 			p = '<hr>';
 		}
 		currentPage.push(p);
+
+		if (showAll) {
+			return;
+		}
+
 		const wordCount = currentPage.join('\n\n')
 		.split(/\s+/).length;
-		if (wordCount <= wordsPerPage) {
+		if (wordCount <= +wordsPerPage) {
 			return;
 		}
 

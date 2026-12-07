@@ -59,7 +59,7 @@ h1, h2 {
 	flex-grow: 0;
 }
 
-.button-box-page {
+#button-box-page {
 	display: flex;
 	justify-content: space-between;
 	padding: 10px 0;
