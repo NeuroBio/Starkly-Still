@@ -2,7 +2,7 @@ const urlParams = new URLSearchParams(window.location.search);
 const bookId = urlParams.get(QueryParams.BOOK);
 const chapterId = +urlParams.get(QueryParams.CHAPTER);
 const pageId = +urlParams.get(QueryParams.PAGE);
-const settings = localStorage.getItem('settings');
+const settings = JSON.parse(localStorage.getItem('settings'), '');
 const wordsPerPage = +urlParams.get(QueryParams.WORDS_PER_PAGE) || settings?.wpp || DEFAULT_WORDS_PER_PAGE;
 
 const activeBook = BookList[bookId];

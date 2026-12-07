@@ -19,7 +19,7 @@
 		<meta name="twitter:image" content="https://neurobio.github.io/Starkly-Still/assets/misc-images/preview.jpg" />
 
 		<link href="../assets/css/shared.css" rel="stylesheet" />
-		<link href="../assets/css/no-context.css" rel="stylesheet" />
+		<link href="../assets/css/settings.css" rel="stylesheet" />
 		<link rel="shortcut icon" type="image/x-icon" href="../favicon.ico">
 	</head>
 	<body>
@@ -31,11 +31,37 @@
 		><</a>
 
 		<section class="frame">
-			<!-- populated by D3 -->
+			<section>
+				<form>
+					<fieldset id="words-per-page">
+						<legend>Words Per Page</legend>
+
+						<label>
+							<input type="radio" name="words-per-page" value="250" checked>
+							250
+						</label>
+
+						<label>
+							<input type="radio" name="words-per-page" value="500">
+							500
+						</label>
+						
+						<label>
+							<input type="radio" name="words-per-page" value="1000">
+							1000
+						</label>
+
+						<label>
+							<input type="radio" name="words-per-page" value="All">
+							Display Full Chapter
+						</label>
+					</fieldset>
+				</form>
+			</section>
 		</section>
 
 		<script src="https://d3js.org/d3.v5.min.js"></script>
 		<script src="../assets/data/books.js"></script>
-		<script src="../assets/scripts/displayNoContext.js"></script>
+		<script src="../assets/scripts/displaySettings.js"></script>
 	</body>
 </html>

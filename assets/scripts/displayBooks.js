@@ -3,7 +3,7 @@ const urlParams = new URLSearchParams(window.location.search);
 const bookList = d3.select('#books');
 const currentBookId = urlParams.get(QueryParams.BOOK) || SeriesList[SeriesTitle.ALPINE].books[0].id;
 const currentBook = BookList[currentBookId];
-const settings = localStorage.getItem('settings');
+const settings = JSON.parse(localStorage.getItem('settings'), '');
 
 let init = false;
 

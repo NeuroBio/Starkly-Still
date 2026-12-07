@@ -1,7 +1,7 @@
 const bookmarks = d3.select('#bookmarks');
 const settingsElement = d3.select('#settings');
 let addedBookmark = false;
-const settings = localStorage.getItem('settings');
+const settings = JSON.parse(localStorage.getItem('settings'), '');
 
 Object.values(BookList).forEach((book) => {
 	let bookmark = localStorage.getItem(book.id);
@@ -31,7 +31,10 @@ if (!addedBookmark) {
 }
 
 if (settings) {
-	settingsElement.append('li').text(`Words Per Page: ${settings.wpp}`);
+	console.log(settings)
+	settingsElement.append('li')
+		.text(`Words Per Page: ${settings.wpp}`)
+		.attr(`class`, 'empty-entry');
 } else {
 	clearSettings();
 }
