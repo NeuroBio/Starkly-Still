@@ -4,7 +4,7 @@ const WordsPerPageOptions = Object.freeze({
 	250: '250',
 	500: '500',
 	1000: '1000',
-	ALL: 'all',
+	ALL: 'All',
 });
 const WordsPerPageLabels = Object.freeze({
 	[WordsPerPageOptions[250]]: '250',

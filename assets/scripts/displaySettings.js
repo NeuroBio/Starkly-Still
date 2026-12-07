@@ -1,8 +1,18 @@
 const wordsPerPage = getWordsPerPageValue();
 
-const wordsPerPageGroup = d3.selectAll('input[type="radio"][name="words-per-page"]');
-wordsPerPageGroup.property('checked', (_, i, nodes) => nodes[i].value === wordsPerPage);
-wordsPerPageGroup.on('change', (_, i, nodes) => {
-	const selectedValue = nodes[i].value;
-	localStorage.setItem('settings', JSON.stringify({ wpp: selectedValue }));
+const wordsPerPageFieldSet = d3.select('#words-per-page');
+Object.values(WordsPerPageOptions).forEach((option) => {
+	const label = wordsPerPageFieldSet.append('label');
+	const radio = label.append('input')
+		.attr('type', 'radio')
+  		.attr('name', 'words-per-page')
+  		.attr('value', option)
+  		.property('checked', option === wordsPerPage);
+	radio.on('change', () => {
+		localStorage.setItem('settings', JSON.stringify({ wpp: radio.node().value }));
+	});
+
+	label.append('span')
+  		.text(WordsPerPageLabels[option]);
+
 });
