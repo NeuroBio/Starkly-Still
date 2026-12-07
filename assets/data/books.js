@@ -41,6 +41,8 @@ const Genre = Object.freeze({
 	SUPERNATURAL: 'Supernatural',
 });
 
+const DEFAULT_WORDS_PER_PAGE = 250;
+
 const QueryParams = Object.freeze({
 	CHAPTER: 'chapter',
 	BOOK: 'book',

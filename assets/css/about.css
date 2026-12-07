@@ -47,3 +47,7 @@ button {
 button:hover {
 	background-color: rgb(46, 43, 46);	
 }
+
+.empty-entry {
+	margin-left: -1em;
+}
