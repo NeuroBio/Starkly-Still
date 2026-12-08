@@ -9,6 +9,6 @@
 
 fieldset {
 	border-radius: .5em;
-	border: solid 2px rgb(156, 82, 185);
+	border: solid 2px var(--main-accent);
 	font-size: 11pt;
 }

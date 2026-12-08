@@ -23,7 +23,7 @@ h1 {
 	font-weight: normal;
 	color: transparent;
 	background-clip: text;
-	background-image: linear-gradient(190deg, rgb(196, 121, 226), rgb(137, 57, 168));
+	background-image: linear-gradient(190deg, var(--title-gradient-light), var(--title-gradient-dark));
 	margin-bottom: -18px;
 }
 
@@ -34,8 +34,8 @@ h1 {
 	padding: 3px 3px;
 	cursor: pointer;
 	text-decoration: none;
-	color: whitesmoke;
-	border: 1px rgb(156, 82, 185) solid;
+	color: var(--main-text);
+	border: 1px var(--main-accent) solid;
 	border-radius: .5em;
 	width: 65px;
 	text-align: center;
@@ -50,8 +50,8 @@ h1 {
 	left: min(calc(100vw - 65px), 750px);
 	cursor: pointer;
 	text-decoration: none;
-	color: rgb(156, 82, 185);
-	border: 1px rgb(156, 82, 185) solid;
+	color: var(--main-accent);
+	border: 1px var(--main-accent) solid;
 	border-radius: 5px;
 	width: 35px;
 	height: 45px;
@@ -63,7 +63,7 @@ h1 {
 }
 
 #content-advisory:hover, #settings:hover {
-	background-color: rgb(46, 43, 46);	
+	background-color: var(--hover);	
 }
 
 #still {
@@ -74,7 +74,7 @@ h1 {
 	bottom: -22px;
 	color: transparent;
 	background-clip: text;
-	background-image: linear-gradient(190deg, rgb(196, 121, 226), rgb(137, 57, 168));
+	background-image: linear-gradient(190deg, var(--title-gradient-light), var(--title-gradient-dark));
 }
 
 .side-by-side {
@@ -104,12 +104,12 @@ hr {
 	overflow: hidden;
 	position: relative;
 	cursor: pointer;
-	background-color: rgb(27, 27, 27);
+	background-color: var(--background);
 	padding: .2em;
 	border-radius: .5em;
 	color: inherit;
 	text-align: left;
-	border: 1px rgb(156, 82, 185) solid;
+	border: 1px var(--main-accent) solid;
 	display: block;
 	line-height: 1.5;
 	box-sizing: content-box;
@@ -117,7 +117,7 @@ hr {
 }
 
 .book:hover {
-	background-color: rgb(46, 43, 46);
+	background-color: var(--hover);
 }
 
 .main-title {
@@ -159,7 +159,7 @@ hr {
 
 /* Right panel */
 #book-info {
-	border: 1px rgb(156, 82, 185) solid;
+	border: 1px var(--main-accent) solid;
 	border-radius: .5em;
 	max-width: 500px;
 	padding: .5em;
@@ -195,7 +195,7 @@ ul {
 footer {
 	position: relative;
 	align-items: center;
-	border-top: solid 2px rgb(156, 82, 185);
+	border-top: solid 2px var(--main-accent);
 	margin-top: 10px;
 	padding-top: 10px;
 }
@@ -206,14 +206,14 @@ footer {
 	padding: 3px 3px;
 	cursor: pointer;
 	text-decoration: none;
-	color: whitesmoke;
-	border: 1px rgb(156, 82, 185) solid;
+	color: var(--main-text);
+	border: 1px var(--main-accent) solid;
 	border-radius: .5em;
 	align-items: center;
 }
 
 .landing-link-button:hover {
-	background-color: rgb(46, 43, 46);	
+	background-color: var(--hover);	
 }
 
 .about-button {
@@ -225,14 +225,14 @@ footer {
 	padding: 3px 3px;
 	cursor: pointer;
 	text-decoration: none;
-	color: whitesmoke;
-	border: 1px rgb(156, 82, 185) solid;
+	color: var(--main-text);
+	border: 1px var(--main-accent) solid;
 	border-radius: .5em;
 	align-items: center;
 }
 
 .about-button:hover {
-	background-color: rgb(46, 43, 46);	
+	background-color: var(--hover);	
 }
 
 .list-button {

@@ -31,7 +31,7 @@ h1, h2 {
 #chapter-text-container {
 	padding: 0 20px;
 	max-width: 500px;
-	border: 1px rgb(156, 82, 185) solid;
+	border: 1px var(--main-accent) solid;
 	border-radius: .5em;
 	flex: 1;
 	display: flex;
@@ -45,7 +45,7 @@ h1, h2 {
 
 
 #chapter-text-container hr {
-	border-color: rgb(72, 52, 77);
+	border-color: var(--chapter-hr);
 	border-style: solid;
 	width: 30%;
 	margin: 4em auto 3.5em auto;
@@ -63,7 +63,7 @@ h1, h2 {
 	display: flex;
 	justify-content: space-between;
 	padding: 10px 0;
-	border-top: solid 2px rgb(156, 82, 185);
+	border-top: solid 2px var(--main-accent);
 }
 
 #page-number {
@@ -79,7 +79,7 @@ footer  {
 	width: 100%;
 	height: 55px;
 	z-index: 1000;
-	background-color: rgb(27, 27, 27);
+	background-color: var(--background);
 	box-sizing: border-box;
 	max-width: 555px;
 }
@@ -95,14 +95,14 @@ footer  {
 }
 
 #bookmark {
-	color: rgb(78, 66, 78);
-	background-color: rgb(27, 27, 27);
-	border: 1px solid rgb(78, 66, 78);
+	color: var(--icon-background);
+	background-color: var(--background);
+	border: 1px solid var(--icon-background);
 }
 
 .bookmarked {
-	color: rgb(216, 140, 247) !important;
-	background-color: rgb(78, 66, 78) !important;
+	color: var(--icon) !important;
+	background-color: var(--icon-background) !important;
 }
 
 #chapter-image-slot {

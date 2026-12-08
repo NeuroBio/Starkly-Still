@@ -9,6 +9,6 @@
 
 article {
 	padding: 1em;
-	border: 1px rgb(156, 82, 185) solid;
+	border: 1px var(--main-accent) solid;
 	border-radius: .5em;
 }

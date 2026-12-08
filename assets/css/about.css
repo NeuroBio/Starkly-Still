@@ -9,7 +9,7 @@
 
 section {
 	padding: 1em;
-	border: 1px rgb(156, 82, 185) solid;
+	border: 1px var(--main-accent) solid;
 	border-radius: .5em;
 }
 
@@ -34,7 +34,7 @@ li {
 
 button {
 	user-select: none;
-	border: 1px rgb(156, 82, 185) solid;
+	border: 1px var(--main-accent) solid;
 	background-color: transparent;
 	border-radius: .5em;
 	color: inherit;
@@ -45,7 +45,7 @@ button {
 }
 
 button:hover {
-	background-color: rgb(46, 43, 46);	
+	background-color: var(--hover);	
 }
 
 .empty-entry {
