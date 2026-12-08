@@ -23,25 +23,27 @@
 		<link rel="shortcut icon" type="image/x-icon" href="../favicon.ico">
 	</head>
 	<body>
-		<div id="stretch-container">
+		<main id="stretch-container">
 			<header>
 				<a
 					id="back"
 					class="icon-button"
 					title="Back to Home"
+					aria-label="Back to Home"
 					target="_parent"
-				><</a>
+				>&lt;</a>
 				<h1 id="book-title">
 					<!-- populate via d3 -->
 				</h1>
 			</header>
-			<div id="chapter-interface">
+			<nav id="chapter-interface">
 				<a
 					id="prior-chapter"
 					class="icon-button"
 					title="Go to Prior Chapter"
+					aria-label="Go to Prior Chapter"
 					target="_parent"
-				><</a>
+				>&lt;</a>
 				<h2>
 					<span id="chapter-section">
 						<!-- populate via d3 -->
@@ -59,24 +61,26 @@
 					id="next-chapter"
 					class="icon-button"
 					title="Go to Next Chapter"
+					aria-label="Go to Next Chapter"
 					target="_parent"
-				>></a>
-			</div>
+				>&gt;</a>
+			</nav>
 
 			<article id="chapter-text-container">
-				<div id="chapter-image-slot">
+				<section id="chapter-image-slot">
 					<!-- populate via d3 -->
-				</div>
-				<div id="chapter-text">
+				</section>
+				<section id="chapter-text">
 					<!-- populate via d3 -->
-				</div>
-				<div id="button-box-page">
+				</section>
+				<nav id="button-box-page">
 					<a
 						id="prior-page"
 						class="icon-button"
 						title="Go to Prior Page"
+						aria-label="Go to Prior Page"
 						target="_parent"
-					><</a>
+					>&lt;</a>
 					<div id="page-number">
 						<!-- populate via d3 -->
 					</div>
@@ -84,11 +88,12 @@
 						id="next-page"
 						class="icon-button"
 						title="Go to Next Page"
+						aria-label="Go to Next Page"
 						target="_parent"
-					>></a>
-				</div>
+					>&gt;</a>
+				</nav>
 			</article>
-		</div>
+		</main>
 
 		<footer>
 			<hr>
@@ -97,12 +102,14 @@
 					class="icon-button footer-button"
 					onclick="scrollToTop()"
 					title="Scroll to Top"
+					aria-label="Scroll to Top"
 				>^</button>
 				<button
 					id="bookmark"
 					class="icon-button footer-button"
 					onclick="bookmarkPage()"
 					title="Bookmark Chapter"
+					aria-label="Bookmark Chapter"
 				>★</button>
 			</div>
 		</footer>

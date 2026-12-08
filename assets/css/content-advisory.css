@@ -1,7 +1,11 @@
-section {
+main {
 	margin-top: 10px;
 	padding: 1em;
 	border: 1px var(--main-accent) solid;
 	border-radius: .5em;
 	max-width: 550px;
+}
+
+h1 {
+	margin: 0;
 }

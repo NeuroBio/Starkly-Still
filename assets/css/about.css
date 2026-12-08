@@ -7,7 +7,7 @@
 	row-gap: 1em;
 }
 
-section {
+article {
 	padding: 1em;
 	border: 1px var(--main-accent) solid;
 	border-radius: .5em;
