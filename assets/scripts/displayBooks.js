@@ -10,7 +10,8 @@ let init = false;
 	const book = series.books[0];
 	const bookEntry = bookList.append('button')
 		.on('click', () => setActiveBook(book, series))
-		.attr('class', 'book');
+		.attr('class', 'book')
+		.attr('aria-label', `View ${series.title}`);
 	
 	bookEntry.append('img')
 		.attr('class', 'small-thumbnail')
