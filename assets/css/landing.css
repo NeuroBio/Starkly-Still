@@ -21,7 +21,6 @@ h1 {
 	font-size: 70pt;
 	font-family: 'BevScript';
 	font-weight: normal;
-	color: rgb(156, 82, 185);
 	color: transparent;
 	background-clip: text;
 	background-image: linear-gradient(190deg, rgb(196, 121, 226), rgb(137, 57, 168));
@@ -49,7 +48,6 @@ h1 {
 	display: flex;
 	top: 40px;
 	left: min(calc(100vw - 65px), 750px);
-	/* padding: 3px 3px; */
 	cursor: pointer;
 	text-decoration: none;
 	color: rgb(156, 82, 185);
