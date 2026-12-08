@@ -13,6 +13,10 @@ body {
 	box-sizing: border-box;
 }
 
+header {
+  position: relative;
+}
+
 h1 {
 	user-select: none;
 	position: relative;
