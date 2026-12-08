@@ -7,6 +7,17 @@
 	row-gap: 1em;
 }
 
+article {
+	padding: 1em;
+	border: 1px var(--main-accent) solid;
+	border-radius: .5em;
+}
+
+h1 {
+	margin: 0;
+}
+
+
 fieldset {
 	border-radius: .5em;
 	border: solid 2px var(--main-accent);
