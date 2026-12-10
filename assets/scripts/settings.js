@@ -14,8 +14,23 @@ const WordsPerPageLabels = Object.freeze({
 	[WordsPerPageOptions.ALL]: 'Display Full Chapter',
 });
 
-root.style('font-size', `${settings?.fontSize || 11}pt`)
+setFontSize(getBaseFontSize());
+
+function getBaseFontSize () {
+	return 	settings?.fontSize || 11;
+}
 
 function getWordsPerPageValue () {
 	return settings?.wpp || WordsPerPageOptions[250];
+}
+
+function getSettings () {
+	return {
+		wpp: getWordsPerPageValue(),
+		fontSize: getBaseFontSize(),
+	};
+}
+
+function setFontSize (size) {
+	root.style('font-size', `${size}pt`)
 }

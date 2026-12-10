@@ -24,8 +24,19 @@ fieldset {
 	font-size: 1rem;
 	display: flex;
 	justify-content: space-between;
+	align-items: center;
 }
 
 legend {
 	font-size: 1.4rem;
+}
+
+input {
+	font-size: 1rem;
+}
+
+#font-size {
+	width: 3rem;
+	margin-right: 15px;
+	padding: 5px 0px 5px 5px;
 }
