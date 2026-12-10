@@ -67,7 +67,7 @@ h1, h2 {
 }
 
 #page-number {
-	font-size: 14pt;
+	font-size: 16pt;
 	user-select: none
 }
 
@@ -98,11 +98,19 @@ footer  {
 	color: var(--icon-background);
 	background-color: var(--background);
 	border: 1px solid var(--icon-background);
+
+	&::before {
+		content: "☆";
+	}
 }
 
 .bookmarked {
 	color: var(--icon) !important;
 	background-color: var(--icon-background) !important;
+
+	&::before {
+		content: "★" !important;
+	}
 }
 
 #chapter-image-slot {
