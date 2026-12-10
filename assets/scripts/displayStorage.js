@@ -33,6 +33,10 @@ if (settings) {
 	settingsElement.append('li')
 		.text(`Words Per Page: ${WordsPerPageLabels[settings.wpp]}`)
 		.attr(`class`, 'empty-entry');
+
+	settingsElement.append('li')
+		.text(`Font Size: ${settings.fontSize}pt`)
+		.attr(`class`, 'empty-entry');
 } else {
 	clearSettings();
 }
