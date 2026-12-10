@@ -37,7 +37,6 @@ function buildHeader() {
 function buildChapterLinks () {
 	if (showAll) {
 		d3.select('#button-box-page').remove();
-		return;
 	}
 
 	const priorChapter = d3.select('#prior-chapter');
